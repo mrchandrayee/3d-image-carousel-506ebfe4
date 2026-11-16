@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 640">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#8ac8dd"/><stop offset="1" stop-color="#e6f6f8"/></linearGradient><linearGradient id="v" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#07111d" stop-opacity=".4"/></linearGradient></defs>
+<rect width="540" height="640" fill="url(#g)"/>
+<circle cx="410" cy="130" r="55" fill="#e6f6f8" opacity=".75"/>
+<path d="M0 350 L105 175 L185 300 L290 115 L430 310 L540 170 L540 640 L0 640Z" fill="#5c9eb6"/>
+        <path d="M0 420 L145 270 L250 390 L385 235 L540 420 L540 640 L0 640Z" fill="#244c68"/>
+        <path d="M105 175 L135 225 L95 214Z M290 115 L330 195 L280 178Z M540 170 L500 240 L540 225Z" fill="#e6f6f8" opacity=".85"/>
+        <path d="M0 470 Q140 410 260 475 T540 455 L540 640 L0 640Z" fill="#8ac8dd" opacity=".75"/>
+        <path d="M0 520 Q170 470 330 530 T540 505" fill="none" stroke="#e6f6f8" stroke-width="12" opacity=".6"/><path d="M0 420 L150 250 L250 400 L380 220 L540 420 L540 640 L0 640Z" fill="#d8f2f4"/>
+<rect width="540" height="640" fill="url(#v)"/>
+</svg>

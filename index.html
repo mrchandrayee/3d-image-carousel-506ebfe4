@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+  <title>3D Image Carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="demo">
+      <h1>3D Image Carousel</h1>
+      <div class="stage">
+        <div class="carousel" id="carousel" aria-label="Rotating 3D image carousel">
+          <figure class="card"><img src="assets/scene-1.svg" alt="Turquoise tropical ocean and cliffs"></figure>
+          <figure class="card"><img src="assets/scene-2.svg" alt="Golden desert canyon"></figure>
+          <figure class="card"><img src="assets/scene-3.svg" alt="Rocky mountain lake"></figure>
+          <figure class="card"><img src="assets/scene-4.svg" alt="Green alpine valley"></figure>
+          <figure class="card"><img src="assets/scene-5.svg" alt="Waterfall and forest"></figure>
+          <figure class="card"><img src="assets/scene-6.svg" alt="Mountain sunset"></figure>
+          <figure class="card"><img src="assets/scene-7.svg" alt="Polar glacier and sea"></figure>
+          <figure class="card"><img src="assets/scene-8.svg" alt="Wildlife close-up"></figure>
+        </div>
+      </div>
+      <div class="hint">Hover to pause · Drag to rotate</div>
+      <div class="controls">
+        <button id="prev" type="button" aria-label="Rotate left">←</button>
+        <button id="toggle" type="button" aria-pressed="false">Pause</button>
+        <button id="next" type="button" aria-label="Rotate right">→</button>
+      </div>
+    </section>
+
+    <div class="code-label">Comment "Carousel" for code</div>
+    <section class="source-panel">
+      <div class="source-heading"><span>CSS SOURCE</span><button id="copy" type="button">Copy CSS</button></div>
+      <pre><code id="sourceCode"></code></pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
